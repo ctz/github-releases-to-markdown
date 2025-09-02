@@ -1,0 +1,11 @@
+[package]
+name = "github-releases-to-markdown"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.3.21", features = ["derive", "env"] }
+octocrab = "0.44"
+regex = "1"
+tokio = { version = "1", features = ["rt", "macros"] }
